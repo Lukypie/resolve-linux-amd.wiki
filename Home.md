@@ -23,3 +23,6 @@
 `sudo gpasswd -a $USER video`
 
 should be enough
+
+**Utilities**
+[https://github.com/RadeonOpenCompute/Experimental_ROC](https://github.com/RadeonOpenCompute/Experimental_ROC)
